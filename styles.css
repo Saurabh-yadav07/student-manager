@@ -1,0 +1,214 @@
+/* ---------- General Reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ---------- Body ---------- */
+body {
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #333;
+}
+
+/* ---------- Header ---------- */
+header {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  padding: 1.5rem 0;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+header h1 {
+  font-size: 2.2rem;
+  color: #fff;
+  letter-spacing: 2px;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.7);
+}
+
+/* ---------- Main Container ---------- */
+#main-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  width: 90%;
+  max-width: 1000px;
+  margin-top: 2rem;
+}
+
+/* ---------- Form Section ---------- */
+#student-form {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  padding: 2rem;
+  flex: 1 1 350px;
+  transition: all 0.3s ease;
+}
+
+#student-form:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+#student-form h2 {
+  color: #fff;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+#student-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+#student-form label {
+  margin-bottom: 0.3rem;
+  color: #fff;
+  font-weight: 500;
+}
+
+#student-form input {
+  padding: 0.7rem;
+  margin-bottom: 1rem;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.85);
+  transition: 0.3s;
+}
+
+#student-form input:focus {
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 255, 200, 0.5);
+}
+
+#student-form button {
+  background: linear-gradient(90deg, #00c9ff, #92fe9d);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 0.8rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#student-form button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0, 255, 200, 0.6);
+}
+
+/* ---------- Total Students Section ---------- */
+#total-student-container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 2rem;
+  flex: 1 1 250px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+#total-student-container h2 {
+  font-size: 1.5rem;
+}
+
+#total-student {
+  color: #00ffcc;
+  font-size: 2rem;
+  text-shadow: 0 0 8px rgba(0, 255, 200, 0.8);
+}
+
+/* ---------- Student List Section ---------- */
+#student-list {
+  width: 90%;
+  max-width: 800px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  margin: 2rem 0;
+  padding: 2rem;
+}
+
+#student-list h2 {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+#student-list ul {
+  list-style-type: none;
+}
+
+#student-list li {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+  margin-bottom: 0.8rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  transition: 0.3s;
+}
+
+#student-list li:hover {
+  transform: scale(1.02);
+  background-color: #fff;
+}
+
+#student-list button {
+  border: none;
+  padding: 0.5rem 0.8rem;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #fff;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+#student-list button:first-of-type {
+  background: #007bff;
+}
+
+#student-list button:last-of-type {
+  background: #ff4b5c;
+}
+
+#student-list button:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  #main-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #student-form,
+  #total-student-container {
+    width: 90%;
+  }
+
+  #student-list li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}
